@@ -1,5 +1,7 @@
 # CS Role Scout
 
+*Customer Success professionals can create their own ATS for their unique job search.*
+
 A small tool for the Customer Success community: scan open CS roles across a list of companies and see them ranked by how well they fit your resume, get your LinkedIn profile critiqued for CS positioning, and get direct feedback on your resume itself.
 
 **Live:** [cs-role-scout.vercel.app](https://cs-role-scout.vercel.app)
