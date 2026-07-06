@@ -28,6 +28,7 @@ export interface ScoredJob {
   rationale: string;
   salary: string | null;
   hasEquity: boolean;
+  descriptionText: string;
 }
 
 function formatSalary(j: ScrapedJob): string | null {
@@ -132,6 +133,7 @@ Return a score and a one-sentence rationale for every posting.`;
         rationale: s?.rationale ?? "",
         salary: formatSalary(j),
         hasEquity: !!j.hasEquity,
+        descriptionText: j.descriptionText || "",
       };
     })
     .filter((r) => r.score >= SCORE_THRESHOLD)

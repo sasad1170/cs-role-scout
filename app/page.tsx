@@ -5,8 +5,9 @@ import { FEEDBACK_EMAIL } from "@/app/lib/constants";
 import JobScoutTab from "@/app/components/JobScoutTab";
 import LinkedInReviewTab from "@/app/components/LinkedInReviewTab";
 import ResumeCritiqueTab from "@/app/components/ResumeCritiqueTab";
+import NewRolesTab from "@/app/components/NewRolesTab";
 
-type Tab = "jobs" | "linkedin" | "resume";
+type Tab = "jobs" | "newroles" | "resume" | "linkedin";
 
 export default function Home() {
   const [tab, setTab] = useState<Tab>("jobs");
@@ -26,6 +27,12 @@ export default function Home() {
           Job Scout
         </button>
         <button
+          className={`tab-button ${tab === "newroles" ? "active" : ""}`}
+          onClick={() => setTab("newroles")}
+        >
+          New Roles Today
+        </button>
+        <button
           className={`tab-button ${tab === "resume" ? "active" : ""}`}
           onClick={() => setTab("resume")}
         >
@@ -40,6 +47,7 @@ export default function Home() {
       </div>
 
       {tab === "jobs" && <JobScoutTab />}
+      {tab === "newroles" && <NewRolesTab />}
       {tab === "resume" && <ResumeCritiqueTab />}
       {tab === "linkedin" && <LinkedInReviewTab />}
 
