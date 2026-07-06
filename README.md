@@ -4,8 +4,6 @@
 
 A small tool for the Customer Success community: scan open CS roles across a list of companies (or broadly across ATS platforms) and see them ranked by how well they fit your resume, get tailored resumes generated automatically for today's best matches, get your LinkedIn profile critiqued for CS positioning, and get direct feedback on your resume itself.
 
-**Live:** [cs-role-scout.vercel.app](https://cs-role-scout.vercel.app)
-
 ## What it does
 
 Four tabs:
@@ -102,6 +100,3 @@ vercel deploy --prod
 - **Daily usage caps**: shared across all users, not per-person — 30 job scans/day, 15 new-role searches/day, 50 LinkedIn reviews/day, 50 resume critiques/day. Adjustable in `app/lib/constants.ts`.
 - **Scrape/search time varies**: it depends on how fast the target ATS sites and search actor respond, not on anything in this codebase. Both scanning tabs show elapsed time while running.
 
-## Feedback
-
-sasad0910@gmail.com
